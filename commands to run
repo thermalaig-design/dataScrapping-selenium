@@ -1,0 +1,4 @@
+python test.py
+python test.py --page-range 1-4 --output-file "guidestar_scraped_data_1_2_20260523_173107.xlsx"
+python ai_enrich_gemini.py
+20
